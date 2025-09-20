@@ -1,0 +1,33 @@
+
+[
+  {
+    "nombre": "Smartphone",
+    "retencion": 5200,
+    "ingresos": 3100,
+    "beneficio": 2800
+  },
+  {
+    "nombre": "Laptop",
+    "retencion": 4300,
+    "ingresos": 2700,
+    "beneficio": 3400
+  },
+  {
+    "nombre": "Mesa de Café",
+    "retencion": 3100,
+    "ingresos": 6900,
+    "beneficio": 4100
+  },
+  {
+    "nombre": "Mouse",
+    "retencion": 2500,
+    "ingresos": 4200,
+    "beneficio": 2700
+  },
+  {
+    "nombre": "Zapatillas Deportivas",
+    "retencion": 2000,
+    "ingresos": 9000,
+    "beneficio": 2900
+  }
+]

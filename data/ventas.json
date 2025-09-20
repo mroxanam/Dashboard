@@ -1,0 +1,14 @@
+[
+  { "mes": "Enero", "ventas": 4200 },
+  { "mes": "Febrero", "ventas": 3800 },
+  { "mes": "Marzo", "ventas": 5100 },
+  { "mes": "Abril", "ventas": 4600 },
+  { "mes": "Mayo", "ventas": 5400 },
+  { "mes": "Junio", "ventas": 7200 },
+  { "mes": "Julio", "ventas": 6100 },
+  { "mes": "Agosto", "ventas": 2900 },
+  { "mes": "Septiembre", "ventas": 6800 },
+  { "mes": "Octubre", "ventas": 6300 },
+  { "mes": "Noviembre", "ventas": 7100 },
+  { "mes": "Diciembre", "ventas": 7500 }
+]

@@ -1,0 +1,8 @@
+[
+  { "nombre": "Órdenes Totales", "valor": "15.240", "icono": "ShoppingBag" },
+  { "nombre": "Órdenes Completadas", "valor": "13.500", "icono": "CheckCircle" },
+  { "nombre": "Órdenes Pendientes", "valor": "1.120", "icono": "Clock" },
+  { "nombre": "Órdenes Canceladas", "valor": "620", "icono": "Ban" }
+]
+
+

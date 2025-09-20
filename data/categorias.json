@@ -1,0 +1,7 @@
+[
+  { "nombre": "Electrónica", "valor": 5200 },
+  { "nombre": "Ropa", "valor": 3000 },
+  { "nombre": "Hogar y Jardín", "valor": 2000 },
+  { "nombre": "Libros", "valor": 1000 },
+  { "nombre": "Otros", "valor": 1500 }
+]

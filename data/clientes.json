@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "nombre": "Ezequiel Fernández",
+    "correo": "ezequiel.fernandez@example.com",
+    "telefono": "+54 9 11 2345-6789",
+    "pais": "Argentina",
+     "imagen": "user1.jpg"
+  },
+  {
+    "id": 2,
+    "nombre": "Sofía Gómez",
+    "correo": "sofia.gomez@example.com",
+    "telefono": "+54 9 11 3456-7890",
+    "pais": "Argentina",
+     "imagen": "user2.jpg"
+  },
+  {
+    "id": 3,
+    "nombre": "Lautaro Martínez",
+    "correo": "lautaro.martinez@example.com",
+    "telefono": "+54 9 11 4567-8901",
+    "pais": "Argentina",
+    "imagen": "user3.jpg"
+  },
+  {
+    "id": 4,
+    "nombre": "Valentina López",
+    "correo": "valentina.lopez@example.com",
+    "telefono": "+54 9 11 5678-9012",
+    "pais": "Argentina",
+    "imagen": "user4.jpg"
+  },
+  {
+    "id": 5,
+    "nombre": "Thiago Rodríguez",
+    "correo": "thiago.rodriguez@example.com",
+    "telefono": "+54 9 11 6789-0123",
+    "pais": "Argentina",
+    "imagen": "user5.jpg"
+  }
+]

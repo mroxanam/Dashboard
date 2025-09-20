@@ -1,0 +1,7 @@
+[
+  { "nombre": "Pendiente", "valor": 60 },
+  { "nombre": "En Proceso", "valor": 45 },
+  { "nombre": "Cancelado", "valor": 30 },
+  { "nombre": "Entregado", "valor": 120 }
+]
+

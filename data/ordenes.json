@@ -1,0 +1,47 @@
+[
+  {
+    "id": "#O001",
+    "cliente": "Ezequiel Fernández",
+    "correo": "ezequiel.fernandez@example.com",
+    "total": "$17450",
+    "estado": "Entregado",
+    "fecha": "30 Ene 2025",
+    "pais": "Argentina"
+  },
+  {
+    "id": "#O002",
+    "cliente": "Sofía Gómez",
+    "correo": "sofia.gomez@example.com",
+    "total": "$63200",
+    "estado": "Pendiente",
+    "fecha": "23 Feb 2025",
+    "pais": "Argentina"
+  },
+  {
+    "id": "#O003",
+    "cliente": "Lautaro Martínez",
+    "correo": "lautaro.martinez@example.com",
+    "total": "$20250",
+    "estado": "Entregado",
+    "fecha": "25 Dic 2024",
+    "pais": "Argentina"
+  },
+  {
+    "id": "#O004",
+    "cliente": "Valentina López",
+    "correo": "valentina.lopez@example.com",
+    "total": "$33000",
+    "estado": "Cancelado",
+    "fecha": "22 Mar 2025",
+    "pais": "Argentina"
+  },
+  {
+    "id": "#O005",
+    "cliente": "Thiago Rodríguez",
+    "correo": "thiago.rodriguez@example.com",
+    "total": "$59550",
+    "estado": "Entregado",
+    "fecha": "5 Mar 2025",
+    "pais": "Argentina"
+  }
+]

@@ -1,0 +1,7 @@
+[
+  { "id": "P001", "nombre": "Teléfono Inteligente", "categoria": "Electrónica", "precio": 699.99, "stock": 120, "ventas": 5200, "imagen": "phone.jpg" },
+  { "id": "P002", "nombre": "Portátil", "categoria": "Electrónica", "precio": 1299.99, "stock": 75, "ventas": 4300, "imagen": "laptop.jpg" },
+  { "id": "P003", "nombre": "Mesa de Café", "categoria": "Hogar", "precio": 249.99, "stock": 95, "ventas": 3100, "imagen": "table.jpg" },
+  { "id": "P004", "nombre": "Mouse", "categoria": "Electrónica", "precio": 49.99, "stock": 180, "ventas": 2500, "imagen": "mouse.jpg" },
+  { "id": "P005", "nombre": "Zapatillas Deportivas", "categoria": "Deportes", "precio": 119.99, "stock": 200, "ventas": 2000, "imagen": "shoes.jpg" }
+]
